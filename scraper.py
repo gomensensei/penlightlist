@@ -1,5 +1,6 @@
 import os
 import re
+import time
 import feedparser
 import requests
 from bs4 import BeautifulSoup
@@ -17,6 +18,20 @@ if not API_KEY:
 
 client = genai.Client(api_key=API_KEY)
 MODEL = 'gemini-3.1-flash-lite'
+
+
+def generate_with_retry(prompt):
+    for delay in (5, 15, 45, None):
+        try:
+            return client.models.generate_content(
+                model=MODEL, contents=prompt,
+                config={"response_mime_type": "application/json"},
+            )
+        except errors.APIError as error:
+            if error.code not in (500, 502, 503, 504) or delay is None:
+                raise
+            print(f'Gemini HTTP {error.code}; retrying in {delay}s.', flush=True)
+            time.sleep(delay)
 
 # 2. 讀取 RSS
 RSS_URL = "https://rssblog.ameba.jp/akihabara48/rss20.xml"
@@ -105,11 +120,7 @@ else:
             """
             
             try:
-                ai_response = client.models.generate_content(
-                    model=MODEL,
-                    contents=prompt,
-                    config={"response_mime_type": "application/json"},
-                )
+                ai_response = generate_with_retry(prompt)
                 result_text = ai_response.text.strip()
                 if "```json" in result_text:
                     result_text = result_text.split("```json")[1].split("```")[0].strip()
