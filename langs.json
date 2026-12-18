@@ -1,5 +1,9 @@
 {
   "zh-HK": {
+    "stage_pick": "選擇公演或名單範本",
+    "stage_members": "點選方格以更換成員",
+    "stage_settings": "調整名單",
+    "stage_theme": "切換明暗模式",
     "app_title": "AKB48 成員名單及應援色",
     "default_title": "「手をつなぎながら」公演",
     "title_placeholder": "點擊輸入公演名稱...",
@@ -109,6 +113,10 @@
     "donate": "捐款支持"
   },
   "ja": {
+    "stage_pick": "公演・テンプレートを選択",
+    "stage_members": "枠を選んでメンバーを変更",
+    "stage_settings": "リストの設定",
+    "stage_theme": "ライト・ダークモードの切り替え",
     "app_title": "AKB48 出演メンバー＆サイリウムカラー",
     "default_title": "「手をつなぎながら」公演",
     "title_placeholder": "公演名を入力してください...",
@@ -218,6 +226,10 @@
     "donate": "カンパ"
   },
   "en": {
+    "stage_pick": "Choose a show or template",
+    "stage_members": "Select a slot to change members",
+    "stage_settings": "List settings",
+    "stage_theme": "Toggle light and dark mode",
     "app_title": "AKB48 Members & Penlight Colors",
     "default_title": "Tewo Tsunaginagara Stage",
     "title_placeholder": "Enter Stage/Concert Name...",
@@ -327,6 +339,10 @@
     "donate": "Donate"
   },
   "zh-CN": {
+    "stage_pick": "选择公演或名单模板",
+    "stage_members": "点选方格更换成员",
+    "stage_settings": "调整名单",
+    "stage_theme": "切换明暗模式",
     "app_title": "AKB48 成员名单及应援色",
     "default_title": "「手をつなぎながら」公演",
     "title_placeholder": "点击输入公演名称...",
@@ -436,6 +452,10 @@
     "donate": "捐款支持"
   },
   "ko": {
+    "stage_pick": "공연 또는 템플릿 선택",
+    "stage_members": "칸을 눌러 멤버 변경",
+    "stage_settings": "목록 설정",
+    "stage_theme": "밝은 모드와 어두운 모드 전환",
     "app_title": "AKB48 멤버 목록 및 응원색",
     "default_title": "「손을 잡으면서」 공연",
     "title_placeholder": "공연/콘서트 이름 입력...",
@@ -545,6 +565,10 @@
     "donate": "후원하기"
   },
   "th": {
+    "stage_pick": "เลือกการแสดงหรือแม่แบบ",
+    "stage_members": "แตะช่องเพื่อเปลี่ยนสมาชิก",
+    "stage_settings": "ตั้งค่ารายชื่อ",
+    "stage_theme": "สลับโหมดสว่างและโหมดมืด",
     "app_title": "รายชื่อสมาชิก AKB48 & สีปากกา",
     "default_title": "สเตจ Tewo Tsunaginagara",
     "title_placeholder": "ป้อนชื่อการแสดง...",
@@ -654,6 +678,10 @@
     "donate": "สนับสนุน"
   },
   "id": {
+    "stage_pick": "Pilih pertunjukan atau templat",
+    "stage_members": "Pilih kotak untuk mengganti anggota",
+    "stage_settings": "Pengaturan daftar",
+    "stage_theme": "Beralih antara mode terang dan gelap",
     "app_title": "Daftar Anggota AKB48 & Warna",
     "default_title": "Stage Tewo Tsunaginagara",
     "title_placeholder": "Masukkan nama acara...",

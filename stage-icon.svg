@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 120" fill="none">
+<defs>
+ <path id="star" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z" fill="#ffda60" stroke="#39315c" stroke-width="2.4"/>
+ <path id="heart" d="M0 11C-26-4-8-18 0-8C8-18 26-4 0 11Z"/>
+ <g id="pen">
+  <rect x="-12" y="-48" width="24" height="60" rx="6"/>
+  <path d="M-6-40V1" stroke="#fff" opacity=".7"/>
+  <path d="M8-40V4" stroke="#714480" opacity=".2"/>
+  <rect x="-9" y="10" width="18" height="40" rx="5" fill="#fff"/>
+  <path d="M-7 43H7V17H2v22h-9" fill="#d8dbff" stroke="none"/>
+  <rect x="-13" y="6" width="26" height="10" rx="3" fill="#ffe99a"/>
+  <circle cy="25" r="3" fill="#ff75a4" stroke-width="2"/>
+ </g>
+</defs>
+<ellipse cx="72" cy="108" rx="45" ry="5" fill="#443565" opacity=".12"/>
+<g stroke="#373053" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(89 60) rotate(27)">
+  <use href="#pen" fill="#6ad9ff"/><use href="#heart" transform="translate(0 -22) scale(.5)" fill="#fff" stroke="none"/>
+ </g>
+ <g transform="translate(54 60) rotate(-23)">
+  <use href="#pen" fill="#ff73aa"/><use href="#heart" transform="translate(0 -22) scale(.5)" fill="#fff" stroke="none"/>
+ </g>
+ <use href="#star" x="70" y="17"/><use href="#star" x="20" y="67"/><use href="#star" x="124" y="74"/>
+ <path d="M13 38l7 2m-3-13 5 4m103 9 6-3m-9-6 3-5" stroke="#d04981"/>
+ <path d="M78 86q32-14 21 4-5 8-21-4-21-11-19 1t19-1l8 18 5-6 8 1-21-13Z" fill="#ffe678" transform="translate(-7 -9) scale(1.02)"/>
+ <circle cx="73" cy="78" r="5.5" fill="#ffb45e"/>
+</g></svg>
